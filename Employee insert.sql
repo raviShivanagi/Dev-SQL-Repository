@@ -33,3 +33,7 @@ VALUES ('Eve Developer', '9990000006', 2, 4, 5);
 -- Developers (reporting to Managers)
 INSERT INTO employee (name, mobile_number, department_id, designation_id, report_to)
 VALUES ('Tim HR Developer', '9990000006', 1, 4, 4);
+
+-- Developers (reporting to Managers)
+INSERT INTO employee (name, mobile_number, department_id, designation_id, report_to)
+VALUES ('Rim HR Developer', '9990000009', 1, 4, 4);
