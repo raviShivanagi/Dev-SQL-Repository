@@ -1,6 +1,3 @@
---Department Insert
-INSERT INTO department (name) VALUES ('HR');
-INSERT INTO department (name) VALUES ('IT');
 
 -- Designation Insert
 INSERT INTO designation (name, parent_designation_id) VALUES ('CEO', NULL);
